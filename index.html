@@ -10,7 +10,13 @@
   <main class="app-shell">
     <section class="timer-card" aria-labelledby="timer-title">
       <h1 id="timer-title">Pomodoro Timer</h1>
-      <div class="timer-display" id="timer-display">25:00</div>
+      <div class="timer-ring" aria-hidden="true">
+        <svg viewBox="0 0 120 120" class="progress-ring">
+          <circle class="ring-bg" cx="60" cy="60" r="54"></circle>
+          <circle class="ring-progress" cx="60" cy="60" r="54" stroke-dasharray="339.292" stroke-dashoffset="0"></circle>
+        </svg>
+        <div class="timer-display" id="timer-display">25:00</div>
+      </div>
       <p class="timer-state" id="timer-state">Ready to start</p>
       <div class="controls">
         <button id="start-button" type="button">Start</button>
